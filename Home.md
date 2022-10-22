@@ -1,12 +1,8 @@
+#  banars_home_page 開発環境
+
 ## banars_home_page 使用ドメイン
 
 `https://home-page-git-maindevelop-banarsbaseball.vercel.app/`
-
-## ローカル立ち上げ方法
-
-- git bash コマンドラインで`yarn run dev`を実行する
-
-#  banars_home_page 開発環境
 
 ## 使用フレームワーク
 `Nuxt.js`
@@ -35,6 +31,10 @@
 `vercel`を使用してデプロイする
 - gitのレポジトリと連携すると無料でデプロイできるらしい
 - デプロイされるタイミングはリモートメインブランチにマージされたタイミング？だと思う
+
+## ローカル立ち上げ方法
+
+- git bash コマンドラインで`yarn run dev`を実行する
 
 ## プロジェクト管理
 `JIRA`でタスク管理をする
